@@ -1,0 +1,14 @@
+dist/Thumbpad.app/Contents/MacOS/Thumbpad: Mach-O 64-bit executable x86_64
+aiortc 1.14.0 av 0+thumbpad
+touches multimedia : ok
+{"name": "sat12-jr307-67a1a4d0-45ce-49fb-acf1-c91829764f23-A2C586EBE475", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}--- log
+2026-12-18 12:37:37 lancement /Users/runner/work/thumbpad/thumbpad/dist/Thumbpad.app/Contents/MacOS/Thumbpad 
+2026-12-18 12:37:41 liaison directe indisponible (paquet aiortc absent : ModuleNotFoundError("No module named 'aiortc'")) : relais seulement
+2026-12-18 12:37:41 relais connecte : thumbpad.app
+2026-12-18 12:37:41 Thumbpad 2.3.4 demarre sur le port 8765 (sat12-jr307-67a1a4d0-45ce-49fb-acf1-c91829764f23-A2C586EBE475)
+2026-12-18 12:37:41 vraie souris prioritaire : oui ; raccourci Ctrl+Option+X : oui
+2026-12-18 12:37:43 relais connecte : broker.emqx.io
+2026-12-18 12:37:43 relais connecte : broker.hivemq.com
+2026-12-18 12:37:43 page du telephone https://thumbpad.app/ : en ligne
+--- stdout
+{"name": "sat12-jr307-67a1a4d0-45ce-49fb-acf1-c91829764f23-A2C586EBE475", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}

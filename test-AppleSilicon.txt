@@ -1,0 +1,14 @@
+dist/Thumbpad.app/Contents/MacOS/Thumbpad: Mach-O 64-bit executable arm64
+aiortc 1.14.0 av 0+thumbpad
+touches multimedia : ok
+curl: (7) Failed to connect to 127.0.0.1 port 8765 after 6 ms: Couldn't connect to server
+{"name": "iad20-gt1025-20e7a7be-64bb-41f3-b253-0693d599ff0d-7240AFEBC009", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}--- log
+2026-12-18 12:40:43 lancement /Users/runner/work/thumbpad/thumbpad/dist/Thumbpad.app/Contents/MacOS/Thumbpad 
+2026-12-18 12:40:43 relais connecte : thumbpad.app
+2026-12-18 12:40:44 Thumbpad 2.3.4 demarre sur le port 8765 (iad20-gt1025-20e7a7be-64bb-41f3-b253-0693d599ff0d-7240AFEBC009)
+2026-12-18 12:40:44 relais connecte : broker.hivemq.com
+2026-12-18 12:40:44 vraie souris prioritaire : oui ; raccourci Ctrl+Option+X : oui
+2026-12-18 12:40:44 page du telephone https://thumbpad.app/ : en ligne
+2026-12-18 12:40:44 relais connecte : broker.emqx.io
+--- stdout
+{"name": "iad20-gt1025-20e7a7be-64bb-41f3-b253-0693d599ff0d-7240AFEBC009", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}

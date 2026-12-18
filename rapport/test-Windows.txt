@@ -1,0 +1,58 @@
+**********************
+PowerShell transcript start
+Start time: 20261218123541
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -command . 'D:\a\_temp\813e016f-0371-4ee9-84e0-474f75d30e14.ps1'
+Process ID: 8492
+PSVersion: 7.6.11
+PSEdition: Core
+GitCommitId: 7.6.11
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is rapport/test-Windows.txt
+installeur : True 20827083
+--- mise a jour par-dessus un Thumbpad ouvert
+Thumbpad ouvert avant : True
+mise a jour, code de sortie : 0
+Thumbpad ferme par l'installeur : True
+ecran applications ouvertes : False
+{"name": "runnervm8z2it", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}
+installe : True
+demarrage (Run) : "C:\Users\runneradmin\AppData\Local\Programs\Thumbpad\Thumbpad.exe" --hidden
+ancien raccourci Demarrage : False
+menu Demarrer : True
+Applications installees : "C:\Users\runneradmin\AppData\Local\Programs\Thumbpad\Thumbpad.exe" --uninstall
+liaison directe : True
+version (fichier) : 2.3.4
+--- apres desinstallation
+programme : False
+reglages : False
+Run : False
+menu Demarrer : False
+Applications installees : False
+>> TerminatingError(Invoke-WebRequest): "No connection could be made because the target machine actively refused it."
+port : ferme
+--- dossier choisi dans l'installeur
+registre InstallDir : C:\Users\runneradmin\Mes Apps\Thumbpad
+copie dans le dossier choisi : True
+pas de copie dans le dossier par defaut : True
+processus lance depuis : C:\Users\runneradmin\Mes Apps\Thumbpad\Thumbpad.exe
+Run : "C:\Users\runneradmin\Mes Apps\Thumbpad\Thumbpad.exe" --hidden
+mise a jour garde le dossier choisi : True
+apres desinstallation, programme : False / dossier : False / registre : False
+**********************
+PowerShell transcript end
+End time: 20261218123652
+**********************
+--- version Store 2.3.4.0 : signature de test, installation, lancement
+paquet installe : Thumbpad.Thumbpad-PhoneRemote_2.3.4.0_x64__qc438q9jwp434
+version Store lancee : True {"name": "runnervm8z2it", "ok": true, "app": "Thumbpad", "version": "2.3.4", "peers": []}
+desinstallee : True
